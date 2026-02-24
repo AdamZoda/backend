@@ -1,0 +1,19 @@
+TEST 1: Set Intent (Prix EMSI)
+💰 **Frais de Scolarité & Coûts d'Inscription :**
+
+- **UIR** : 72 000 DH a 90 000 DH / an
+- **UM6P** : 75 000 DH a 100 000 DH / an
+- **HEM** : 65 000 DH a 75 000 DH / an
+- **ESCA** : 60 000 DH a 70 000 DH / an
+
+💡 *Les prix varient selon les filières. Est-ce qu'une école en particulier t'intéresse ?*
+
+TEST 2: Context Retrieval (Et pour UIR ?)
+💰 **Frais pour UIR :**
+
+- **Scolarité :** 72 000 DH a 90 000 DH / an
+- **Détails :** Variable selon la filière (Business vs Ingénierie). Logement en sus.
+
+
+TEST 3: Dynamic Routing (Durée ENSA)
+🎓 La durée des études à **ENSA** est de : **5 ans**.

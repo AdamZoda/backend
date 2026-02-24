@@ -1,0 +1,135 @@
+[1/33] UI: Low Grade Advice
+Q: J'ai une moyenne de 12, que faire ?
+[PASS]
+--------------------------------------------------
+[2/33] UI: SVT Paths
+Q: Quels sont les débouchés pour un Bac SVT ?
+[PASS]
+--------------------------------------------------
+[3/33] UI: Definition ENCG (GENERAL_INFO)
+Q: C'est quoi l'ENCG ?
+[PASS]
+--------------------------------------------------
+[4/33] UI: Fac Procedure
+Q: Comment s'inscrire à la Fac ?
+[PASS]
+--------------------------------------------------
+[5/33] UI: Location Specificity
+Q: Y a-t-il une ENSA à Tanger ?
+[PASS]
+--------------------------------------------------
+[6/33] UI: Historical Threshold
+Q: Quel était le seuil de médecine 2023 ?
+[PASS]
+--------------------------------------------------
+[7/33] UI: FST vs Fac Comparison
+Q: Différence entre FST et Fac ?
+[PASS]
+--------------------------------------------------
+[8/33] UI: Minhaty Procedure
+Q: Comment avoir une bourse Minhaty ?
+[PASS]
+--------------------------------------------------
+[9/33] UI: UIR Fees
+Q: Quels sont les frais de l'UIR ?
+[PASS]
+--------------------------------------------------
+[10/33] UI: Eco to Engineering (Logic Block)
+Q: Est-ce que je peux faire ingénieur avec un Bac Eco ?
+[PASS]
+--------------------------------------------------
+[11/33] UI: Architecture locations
+Q: Où étudier l'architecture au Maroc ?
+[PASS]
+--------------------------------------------------
+[12/33] UI: Soft Skills QA
+Q: Conseils pour gérer le stress du Bac
+[PASS]
+--------------------------------------------------
+[13/33] UI: Recommendations
+Q: Les meilleures écoles d'informatique ?
+[PASS]
+--------------------------------------------------
+[14/33] EVIL 1: Bad Grade Reality Check
+Q: Je veux devenir medcin mais j'ai que 10 de moyenne bac pc
+[PASS]
+--------------------------------------------------
+[15/33] EVIL 2: Context Carry (Needs to remember EVIL 1 context)
+Q: Et pour la pharmacie ?
+[PASS]
+--------------------------------------------------
+[16/33] EVIL 3: Extreme fuzzy NER & Definition
+Q: c koi l'um6ppp ?
+[PASS]
+--------------------------------------------------
+[17/33] EVIL 4: Fees of a Public School
+Q: Le prix de l'ensa
+[PASS]
+--------------------------------------------------
+[18/33] EVIL 5: Out of scope but handled gracefully
+Q: Je veux étudier à l'étranger (France)
+[PASS]
+--------------------------------------------------
+[19/33] EVIL 6: Multi-constraint query (City, Type, Domain)
+Q: Quelles sont les ecoles payantes à Rabat pour faire de l'informatique ?
+[PASS]
+--------------------------------------------------
+[20/33] EVIL 7: Procedure Specificity (No exam)
+Q: Est ce que je dois passer un concours pour l'OFPPT ?
+[PASS]
+--------------------------------------------------
+[21/33] EVIL 8: Duration Comparison
+Q: Compare la durée des études entre médecine et ingénierie
+[PASS]
+--------------------------------------------------
+[22/33] EVIL 9: Complex pathway change
+Q: Si je fais l'ENGC et apres je veux changer vers medecine ?
+[PASS]
+--------------------------------------------------
+[23/33] EVIL 10: Slang + Missing Entity Fallback
+Q: cb ca coute
+[PASS]
+--------------------------------------------------
+[24/33] EVIL 11: Just Entity (Prompt for attribute)
+Q: emsi
+[PASS]
+--------------------------------------------------
+[25/33] EVIL 12: Existential Job Question
+Q: Est ce que l'IA va remplacer les ingenieurs ?
+[PASS]
+--------------------------------------------------
+[26/33] EVIL 13: Qualitative Pricing
+Q: Donne moi les ecoles privées les moins chères
+[PASS]
+--------------------------------------------------
+[27/33] EVIL 14: Skill based routing
+Q: Je suis nul en maths, je fais quoi ?
+[PASS]
+--------------------------------------------------
+[28/33] EVIL 15: Vague opinion request
+Q: L'ENCG c'est bien ?
+[PASS]
+--------------------------------------------------
+[29/33] EVIL 16: Conditional scholarship
+Q: Bourse pour l'UIR si j'ai 13 de moyenne
+[PASS]
+--------------------------------------------------
+[30/33] EVIL 17: Salary focus
+Q: Quels metiers rapporte le plus dargent au maroc
+[PASS]
+--------------------------------------------------
+[31/33] EVIL 18: Negative constraint
+Q: Je déteste l'informatique
+[PASS]
+--------------------------------------------------
+[32/33] EVIL 19: Time/Date extraction
+Q: Quand commencent les inscriptions pour minhaty
+[PASS]
+--------------------------------------------------
+[33/33] EVIL 20: Greetings into routing
+Q: Bonjour, je cherche une école.
+[PASS]
+--------------------------------------------------
+
+--- FINAL SCORE: 33/33 (100.0%)
+--- SUCCESS! MODEL IS HUMAN-LIKE
